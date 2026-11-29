@@ -1,6 +1,6 @@
 # Lexical source contract
 
-The Flix 0.80.0 compiler at `0c641c73c4635dee992d01c4364f224ea56d9a46`
+The Flix 0.81.0 compiler at `f204e53fb337d3e2266eab7fefdcfd50e1eebe21`
 is the source of the committed lexical inventory. `FLIX_COMPILER.revision` in
 `scripts/external-checkout.mjs` is the executable authority; there is no second
 `flix-pin.json` declaration to update independently.
@@ -14,7 +14,7 @@ update the authority, regenerate from the matching checkout, and review the
 inventory and grammar tests together.
 
 CI also checks the independently maintained `pin.json` from flix-spec commit
-`34630fe87450c0c2d52c4543b68de97c99a46920` (the merged 0.80 source in flix-spec PR #23). Its `upstream.commit` must equal the compiler
+`08a6ac70b5212c0dac176d4f11931126b76a032a` (the 0.81 source in flix-spec PR #26). Its `upstream.commit` must equal the compiler
 authority and the lexicon stamp. The producer revision is a separate input, not
 another local compiler declaration. CI fetches only this metadata and runs no spec build.
 Locally, `npm run check:pin -- --flix-spec <checkout>` (or `FLIX_SPEC`) preserves

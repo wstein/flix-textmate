@@ -67,7 +67,11 @@ test('CLI checks the committed lexicon from any working directory', () => {
   const result = spawnSync(
     process.execPath,
     [fileURLToPath(new URL('../../scripts/check-flix-pin.mjs', import.meta.url))],
-    { cwd: '/', encoding: 'utf8' },
+    {
+      cwd: '/',
+      encoding: 'utf8',
+      env: { ...process.env, FLIX_SPEC: '', FLIX_SPEC_PIN: '' },
+    },
   );
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /OK: lexicon source matches/);
