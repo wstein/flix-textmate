@@ -43,6 +43,10 @@ const MUST_BE_UNSCOPED = [
     subject: 'reflexivity',
     why: 'law no longer introduces a declaration',
   },
+  // Prelude type aliases are ordinary names, not lexer keywords.
+  { text: 'Global', why: 'library type alias' },
+  { text: 'Read', why: 'library type alias' },
+  { text: 'Write', why: 'library type alias' },
   // Names that merely start with, or extend, a keyword. Lexer.acceptIfKeyword rejects a
   // keyword when the next character is a name character (Lexer.isNameChar).
   { text: 'let!', why: '`!` is a name character, so this is one name' },

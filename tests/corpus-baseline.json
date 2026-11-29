@@ -1,8 +1,8 @@
 {
   "comment": "Baseline for scripts/audit-corpus.mjs. Coverage is a ratchet, not a target — see the header of that script before raising it.",
-  "sourceRevision": "0c641c73c4635dee992d01c4364f224ea56d9a46",
-  "corpusFiles": 895,
-  "nonWhitespaceChars": 5242689,
-  "coveragePercent": 65.79,
+  "sourceRevision": "f204e53fb337d3e2266eab7fefdcfd50e1eebe21",
+  "corpusFiles": 890,
+  "nonWhitespaceChars": 5021122,
+  "coveragePercent": 65.84,
   "distinctScopes": 64
 }

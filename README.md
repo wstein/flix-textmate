@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE.md)
 [![Node](https://img.shields.io/badge/node-%E2%89%A5%2022.18-5FA04E.svg?logo=node.js&logoColor=white)](package.json)
 [![Scopes](https://img.shields.io/badge/scopes-64-blue.svg)](docs/SCOPES.md)
-[![Corpus coverage](https://img.shields.io/badge/corpus%20coverage-65.79%25-blue.svg)](tests/corpus-baseline.json)
+[![Corpus coverage](https://img.shields.io/badge/corpus%20coverage-65.84%25-blue.svg)](tests/corpus-baseline.json)
 [![Grammar](https://img.shields.io/badge/scopeName-source.flix-blue.svg)](syntaxes/flix.tmLanguage.json)
 
 A TextMate grammar for the [Flix](https://flix.dev) programming language, authored in
@@ -226,21 +226,22 @@ other pull request.
 Apache License 2.0. The grammar carries forward the copyright notice of the upstream
 `flix/textmate` grammar it replaces.
 
-### Flix 0.80 source baseline
+### Flix 0.81 source baseline
 
-The lexical inventory and corpus checks require Flix v0.80.0 at
-`0c641c73c4635dee992d01c4364f224ea56d9a46`. The boundary and scope-mapping
+The lexical inventory and corpus checks require Flix v0.81.0 at
+`f204e53fb337d3e2266eab7fefdcfd50e1eebe21`. The boundary and scope-mapping
 oracle is tree-sitter-flix at `377841bfbedcd10d818e213b8b8e34c51d081119`
 ([migration PR #13](https://github.com/wstein/tree-sitter-flix/pull/13));
 this pin does not imply that the PR has merged. External checks reject another HEAD.
 
-The Flix 0.80 inventory includes `val` as a keyword and excludes the retired keywords `law` and `lawful`. Neither those names nor a
+The Flix 0.81 inventory adds `@NoSubEff`; `Global`, `Read`, and `Write` are library aliases, not lexer keywords. `Static` remains a lexer keyword. The inventory includes `val` as a keyword and excludes the retired keywords `law` and `lawful`. Neither those names nor a
 following name receive declaration scopes. Operators and primitive types are unchanged.
 The accepted annotation inventory removes `Export` and replaces `LoweringTarget` with
 `LoweringTargetChannel` and `LoweringTargetDatalog`. Annotation highlighting remains
 lexical: every `@` followed by ASCII letters is highlighted, including unknown names.
 
-The 0.80 corpus has 895 files, 65.79% coverage and 64 scopes; no file ends in an open rule.
+The 0.81 corpus has 890 files, 65.84% coverage and 64 scopes; no file ends in an open rule.
+The 0.80 corpus contained 895 files, with 65.79% coverage and 64 scopes.
 The earlier 0.79 corpus contained 894 files, with 65.79% coverage and 64 scopes.
 Both the original grammar at `ead9878a26cae5b2568768eddbd6f5c0789ba69e` and
 the migrated grammar measure 65.79% on these same 5,218,078 non-whitespace
