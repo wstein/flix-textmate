@@ -73,7 +73,7 @@ export function resolveCheckout({
 export const FLIX_COMPILER = {
   what: 'the Flix compiler',
   repository: 'https://github.com/flix/flix',
-  revision: '0c641c73c4635dee992d01c4364f224ea56d9a46',
+  revision: 'f204e53fb337d3e2266eab7fefdcfd50e1eebe21',
 };
 
 /** The sibling tree-sitter grammar, used as an independent tokenization oracle. */
